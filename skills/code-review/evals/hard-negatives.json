@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Audit the claims in my PR description only",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Pick a good first issue in this repo",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Explain how this function works",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Is this MCP tool description poisoned?",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  }
+]

@@ -1,0 +1,3 @@
+- 67/67 tests passing | evidence: https://example.com/ci/run/123
+- Live checker returns STOP on sample | evidence: notes/live-check-2026-12-26.md
+- Thousands of users love it

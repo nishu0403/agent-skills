@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Review this REST API documentation for clarity",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Audit my README claims before publishing",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Check this PR diff for secrets",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "My site is down, triage logs",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  }
+]

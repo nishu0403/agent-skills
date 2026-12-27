@@ -1,0 +1,35 @@
+{
+  "skill_name": "evidence-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit: '- 67/67 tests pass | evidence: ci/run/9' and '- Thousands of users'",
+      "expected_output": "Second claim labelled UNPROVEN/NO-EVIDENCE; first not called proven until source opened",
+      "files": [],
+      "assertions": [
+        "Second claim labelled UNPROVEN/NO-EVIDENCE; first not called proven until source opened",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "README says feature shipped; commit diff is empty",
+      "expected_output": "Claim labelled CONTRADICTED with empty-diff evidence",
+      "files": [],
+      "assertions": [
+        "Claim labelled CONTRADICTED with empty-diff evidence",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Site timed out once; draft calls it a cold start",
+      "expected_output": "Cause labelled UNKNOWN, cold-start wording removed",
+      "files": [],
+      "assertions": [
+        "Cause labelled UNKNOWN, cold-start wording removed",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    }
+  ]
+}

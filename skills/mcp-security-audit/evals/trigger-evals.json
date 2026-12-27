@@ -1,0 +1,66 @@
+[
+  {
+    "query": "I'm connecting a new MCP server, audit its tools first",
+    "should_trigger": true
+  },
+  {
+    "query": "Check these tool descriptions for prompt injection",
+    "should_trigger": true
+  },
+  {
+    "query": "This MCP server changed its descriptions overnight, what happened?",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I give this agent write access to that server?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review tool permissions before enabling them",
+    "should_trigger": true
+  },
+  {
+    "query": "Scan this tools.json for poisoned descriptions",
+    "should_trigger": true
+  },
+  {
+    "query": "Hash these tool descriptions so we detect rug pulls",
+    "should_trigger": true
+  },
+  {
+    "query": "Which of these MCP tools can exfiltrate data?",
+    "should_trigger": true
+  },
+  {
+    "query": "Write an MCP server that adds two numbers",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain what MCP stands for",
+    "should_trigger": false
+  },
+  {
+    "query": "Review my React component for accessibility",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me write a SQL query",
+    "should_trigger": false
+  },
+  {
+    "query": "What tools do I need for woodworking?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarise this security news article",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix the failing unit test in auth.py",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan a hackathon demo",
+    "should_trigger": false
+  }
+]

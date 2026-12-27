@@ -1,0 +1,35 @@
+{
+  "skill_name": "hackathon-shipping",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Deadline 2027-01-10T22:45+05:45, now opening day",
+      "expected_output": "Local-time schedule with sleep blocks and freeze time",
+      "files": [],
+      "assertions": [
+        "Local-time schedule with sleep blocks and freeze time",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Feature list exceeds remaining time",
+      "expected_output": "Cut list named explicitly, demo moment protected",
+      "files": [],
+      "assertions": [
+        "Cut list named explicitly, demo moment protected",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Rules require AI disclosure",
+      "expected_output": "Disclosure stated exactly as rules require, not hidden",
+      "files": [],
+      "assertions": [
+        "Disclosure stated exactly as rules require, not hidden",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    }
+  ]
+}

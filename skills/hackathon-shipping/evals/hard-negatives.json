@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Plan my semester project timeline",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Audit my hackathon submission claims",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Review code before freeze",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Triage production outage during demo",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  }
+]

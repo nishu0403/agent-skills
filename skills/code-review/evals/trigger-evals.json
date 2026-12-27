@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Review this pull request before I merge",
+    "should_trigger": true
+  },
+  {
+    "query": "Check my own diff before pushing",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this AI-written code I didn't write line by line",
+    "should_trigger": true
+  },
+  {
+    "query": "Look at this diff for secrets and missing tests",
+    "should_trigger": true
+  },
+  {
+    "query": "Is this PR safe to approve?",
+    "should_trigger": true
+  },
+  {
+    "query": "Review changes to the auth middleware",
+    "should_trigger": true
+  },
+  {
+    "query": "Check whether tests cover this change",
+    "should_trigger": true
+  },
+  {
+    "query": "Give findings with file and line for this patch",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a new feature from scratch",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain how git rebase works",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit my README claims for evidence",
+    "should_trigger": false
+  },
+  {
+    "query": "Triage the production outage",
+    "should_trigger": false
+  },
+  {
+    "query": "Pick a good first issue for me",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a logo for my project",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me prepare a hackathon pitch",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this error message",
+    "should_trigger": false
+  }
+]

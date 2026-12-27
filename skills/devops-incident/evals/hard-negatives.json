@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Plan capacity for next quarter",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Audit postmortem claims for publication",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Review the rollback PR diff",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Local dev server won't start, no users",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  }
+]

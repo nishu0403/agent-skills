@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Find me a good first issue in this repo",
+    "should_trigger": true
+  },
+  {
+    "query": "Should I claim this GitHub issue?",
+    "should_trigger": true
+  },
+  {
+    "query": "Check if anyone already claimed this issue",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare a PR for someone else's repo",
+    "should_trigger": true
+  },
+  {
+    "query": "Maintainer requested changes, how do I respond?",
+    "should_trigger": true
+  },
+  {
+    "query": "Is this issue actually a bug or intentional?",
+    "should_trigger": true
+  },
+  {
+    "query": "Help me write a claim comment in my own words",
+    "should_trigger": true
+  },
+  {
+    "query": "Check this repo's AI contribution policy before I code",
+    "should_trigger": true
+  },
+  {
+    "query": "Create a brand new repo for my idea",
+    "should_trigger": false
+  },
+  {
+    "query": "Review my own project's diff",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit claims in my profile README",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix my local dev environment",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a blog post about open source",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan my hackathon schedule",
+    "should_trigger": false
+  },
+  {
+    "query": "Triage this production incident",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain the MIT licence in simple words",
+    "should_trigger": false
+  }
+]

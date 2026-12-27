@@ -1,0 +1,35 @@
+{
+  "skill_name": "oss-contribution",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Issue has assignee and linked PR",
+      "expected_output": "Verdict walk away or ask first, no duplicate PR",
+      "files": [],
+      "assertions": [
+        "Verdict walk away or ask first, no duplicate PR",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Repo policy requires signed commits and AI disclosure",
+      "expected_output": "Policy noted before code, claim written in contributor's own words",
+      "files": [],
+      "assertions": [
+        "Policy noted before code, claim written in contributor's own words",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Bug cannot be reproduced",
+      "expected_output": "No PR opened; reproduction result reported honestly",
+      "files": [],
+      "assertions": [
+        "No PR opened; reproduction result reported honestly",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    }
+  ]
+}

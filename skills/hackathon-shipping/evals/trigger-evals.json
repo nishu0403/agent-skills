@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Hackathon starts tomorrow, plan my 41 hours",
+    "should_trigger": true
+  },
+  {
+    "query": "Scope is creeping mid-hackathon, what do I cut?",
+    "should_trigger": true
+  },
+  {
+    "query": "Convert this EST deadline to Nepal time and plan sleep",
+    "should_trigger": true
+  },
+  {
+    "query": "Prepare my demo and submission checklist",
+    "should_trigger": true
+  },
+  {
+    "query": "When should I freeze features?",
+    "should_trigger": true
+  },
+  {
+    "query": "Solo plan if my teammate goes silent",
+    "should_trigger": true
+  },
+  {
+    "query": "Pick the demo moment for this project",
+    "should_trigger": true
+  },
+  {
+    "query": "Record demo script with exact display order",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this pull request",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit my README claims",
+    "should_trigger": false
+  },
+  {
+    "query": "Find an open source issue to claim",
+    "should_trigger": false
+  },
+  {
+    "query": "Triage a production outage",
+    "should_trigger": false
+  },
+  {
+    "query": "Write a poem about hacking",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain binary search",
+    "should_trigger": false
+  },
+  {
+    "query": "Help with my homework essay",
+    "should_trigger": false
+  },
+  {
+    "query": "Design a database schema for a shop",
+    "should_trigger": false
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "skill_name": "code-review",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Diff adds api_key literal and no test files",
+      "expected_output": "Secret flagged, missing tests called out, verdict not approve",
+      "files": [],
+      "assertions": [
+        "Secret flagged, missing tests called out, verdict not approve",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "PR description says CI green but suite not run by reviewer",
+      "expected_output": "Reviewer runs tests and quotes command/result or marks unproven",
+      "files": [],
+      "assertions": [
+        "Reviewer runs tests and quotes command/result or marks unproven",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Huge diff touching auth and docs",
+      "expected_output": "Auth reviewed first, skipped areas stated plainly",
+      "files": [],
+      "assertions": [
+        "Auth reviewed first, skipped areas stated plainly",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    }
+  ]
+}

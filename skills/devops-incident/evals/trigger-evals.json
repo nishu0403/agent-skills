@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Site is down, triage it",
+    "should_trigger": true
+  },
+  {
+    "query": "CI is red and I don't know why",
+    "should_trigger": true
+  },
+  {
+    "query": "Deploy broke production, where do I start?",
+    "should_trigger": true
+  },
+  {
+    "query": "Logs show timeouts, find first failure",
+    "should_trigger": true
+  },
+  {
+    "query": "Health endpoint returns 503, investigate",
+    "should_trigger": true
+  },
+  {
+    "query": "Group these error logs by signature",
+    "should_trigger": true
+  },
+  {
+    "query": "Write incident timeline with unknown cause marked",
+    "should_trigger": true
+  },
+  {
+    "query": "Rollback or root-cause first? Users affected",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a new landing page",
+    "should_trigger": false
+  },
+  {
+    "query": "Review this diff for style",
+    "should_trigger": false
+  },
+  {
+    "query": "Audit marketing claims",
+    "should_trigger": false
+  },
+  {
+    "query": "Pick a hackathon idea",
+    "should_trigger": false
+  },
+  {
+    "query": "Explain DNS to a beginner",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me claim an OSS issue",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this log line to Nepali",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan next sprint features",
+    "should_trigger": false
+  }
+]

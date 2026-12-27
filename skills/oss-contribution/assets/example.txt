@@ -1,0 +1,1 @@
+{"title":"Dropdown does not close","body":"Steps to reproduce...","labels":[{"name":"good first issue"}],"assignees":[],"comments":3,"linked_prs":0}

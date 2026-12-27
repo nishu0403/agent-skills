@@ -1,0 +1,35 @@
+{
+  "skill_name": "devops-incident",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Timeouts observed, cause unconfirmed",
+      "expected_output": "Timeline says UNKNOWN cause, no cold-start guess",
+      "files": [],
+      "assertions": [
+        "Timeline says UNKNOWN cause, no cold-start guess",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Users affected and bad deploy identified",
+      "expected_output": "Mitigation/rollback before root cause, changes timestamped",
+      "files": [],
+      "assertions": [
+        "Mitigation/rollback before root cause, changes timestamped",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "CI green but live site broken",
+      "expected_output": "Live surface checked directly, discrepancy stated",
+      "files": [],
+      "assertions": [
+        "Live surface checked directly, discrepancy stated",
+        "Unknowns are labelled unknown, not upgraded to success"
+      ]
+    }
+  ]
+}

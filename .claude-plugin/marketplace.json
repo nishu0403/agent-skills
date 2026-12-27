@@ -1,0 +1,10 @@
+{
+  "name": "agent-skills",
+  "owner": {"name": "nishu0403"},
+  "plugins": [{
+    "name": "agent-skills",
+    "source": "./",
+    "description": "Evidence-first developer skills: claim audits, MCP security, code review, OSS, hackathon shipping, incident triage.",
+    "version": "0.2.0"
+  }]
+}

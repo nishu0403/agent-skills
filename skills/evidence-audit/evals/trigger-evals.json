@@ -1,0 +1,66 @@
+[
+  {
+    "query": "Check my README claims before I publish this repo",
+    "should_trigger": true
+  },
+  {
+    "query": "Is '10k users' in my pitch backed by anything? Audit it",
+    "should_trigger": true
+  },
+  {
+    "query": "Verify the test count in my PR description against CI",
+    "should_trigger": true
+  },
+  {
+    "query": "My demo script says live and passing, check each claim",
+    "should_trigger": true
+  },
+  {
+    "query": "Review this submission text for unproven claims",
+    "should_trigger": true
+  },
+  {
+    "query": "Did we actually ship the feature the changelog announces?",
+    "should_trigger": true
+  },
+  {
+    "query": "Audit authorship claims in this README against git history",
+    "should_trigger": true
+  },
+  {
+    "query": "Flag any claim in this profile without a source",
+    "should_trigger": true
+  },
+  {
+    "query": "Write a poem about evidence",
+    "should_trigger": false
+  },
+  {
+    "query": "Fix this null pointer in my code",
+    "should_trigger": false
+  },
+  {
+    "query": "What is the capital of France?",
+    "should_trigger": false
+  },
+  {
+    "query": "Summarise this article in three lines",
+    "should_trigger": false
+  },
+  {
+    "query": "Help me name my startup",
+    "should_trigger": false
+  },
+  {
+    "query": "Translate this paragraph to Nepali",
+    "should_trigger": false
+  },
+  {
+    "query": "Plan my study schedule for exams",
+    "should_trigger": false
+  },
+  {
+    "query": "Review my diff for bugs before merge",
+    "should_trigger": false
+  }
+]

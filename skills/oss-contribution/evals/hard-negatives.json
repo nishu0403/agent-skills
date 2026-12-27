@@ -1,0 +1,26 @@
+[
+  {
+    "query": "Review my own repo's PR",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Fix a bug in my personal project",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Audit claims in my submission",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  },
+  {
+    "query": "Plan my hackathon demo",
+    "should_trigger": false,
+    "hard_negative": true,
+    "route_to": null
+  }
+]
