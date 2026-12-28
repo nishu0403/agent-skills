@@ -38,9 +38,12 @@ Notes, honestly:
 - The `.agents/skills/` convention is shared by several clients (Codex,
   Gemini CLI, Copilot CLI among them), which is why `codex` and `generic`
   land in the same place. One copy can serve all of them.
-- Once this repo is public, `npx skills add nishu0403/agent-skills`
-  (the skills.sh CLI) should also work, since it installs from GitHub
-  repos in this format. That path is untested until the repo is published.
+- This repo went public on Dec 27, 2026, so `npx skills add
+  nishu0403/agent-skills` (the skills.sh CLI) should also work, since it
+  installs from GitHub repos in this format. Nobody has tested that path
+  yet, me included. If you try it, say whether it worked in
+  [Discussion #1](https://github.com/nishu0403/agent-skills/discussions/1);
+  until then the clone-and-install commands above are the tested route.
 - What was actually tested here: the installer copying into temp
   directories for every target, subset/dry-run/no-overwrite/force
   behaviour, and the validator passing on the installed copies

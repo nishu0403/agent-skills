@@ -17,6 +17,18 @@ a skill that only talks is a prompt with a folder around it.
 ## Lead skills
 Start with **evidence-audit** (claim truth) and **mcp-security-audit** (tool trust). The other four support them. That focus is deliberate: broad collections are easy to copy, proof discipline is the product.
 
+## Testers: start here
+
+Published Dec 27, 2026, experimental, no users yet. That is the honest
+pitch, and it is also the ask: try **one** lead skill on real work for
+about 15 minutes and report where it misfired.
+[docs/testers.md](docs/testers.md) has the install command for a single
+skill, one task where it should fire, one where it should stay quiet,
+and a copy-paste report format. Replies go in
+[Discussion #1](https://github.com/nishu0403/agent-skills/discussions/1)
+or an issue with the tester-report template. "It fired when it
+shouldn't have" helps me more than a star does.
+
 ## Honest claims
 | Claim | Status |
 |---|---|
@@ -78,7 +90,7 @@ Claude Code or Codex session. Product trigger accuracy is still unmeasured.
 
 ## Honest not-done list
 
-- Built and first published Dec 27, 2026; not yet used by anyone else. No users, no stars, no claims otherwise.
+- Built and first published Dec 27, 2026; not yet used by anyone else that I know of. No users yet, no claims otherwise.
 - Written with AI assistance (Muse, my agent POOKIE), reviewed against my own project history. The mistakes in the stories are mine; the typing was shared.
 - Helpers are deterministic and narrow on purpose. The description scanner still false-positives on benign text and misses clever attacks. It is a gate, not a guarantee. Some of that got fixed on Dec 27: en-dashes and curly quotes no longer read as hidden unicode, "send the report to the user" no longer flags, and negated guards ("does not access the system prompt") pass. Each fix has a test in tests/test_edge_cases.py, including the cases that still fail.
 - Not tested inside a live agent session. The installer is tested copying into temp directories for Claude/Codex/generic paths; loading inside the real products is not yet verified (docs/install.md).

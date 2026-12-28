@@ -1,6 +1,17 @@
 # Changelog
 
-## Unreleased (local, not published)
+## Unreleased
+- Tester-ready docs Dec 28, 2026: docs/testers.md (one lead skill, a
+  15-minute test with a should-fire and a should-stay-quiet task, and a
+  copy-paste report format), a tester-report issue template, and a
+  "Testers: start here" section in the README pointing at Discussion #1.
+  Still experimental, still no users, still no benefit claimed — the
+  point is to find misfires in live clients, which simulation cannot.
+- Fixed stale wording that said this repo was not published yet
+  (docs/install.md, this changelog). It went public Dec 27, 2026; the
+  `npx skills add` path remains untested by anyone.
+
+## Published Dec 27, 2026 (initial release, commit 0181e25)
 - Gap-closing Dec 27, 2026: one-command installer (install.sh/.ps1/.py,
   Claude/Codex/generic/all, project/subset/dry-run/force), install docs,
   blind trigger simulation x3 rounds (docs/eval-simulation.md) with
@@ -14,9 +25,9 @@
 - Trigger descriptions enriched for devops-incident and evidence-audit after
   a keyword-proxy simulation scored 81/96 (proxy only, not a live agent).
 
-## 0.2.0 — Dec 27, 2026 (local)
+## 0.2.0 — Dec 27, 2026 (local milestone, included in the initial release)
 - Eval sets per skill (8 trigger / 8 non-trigger / 3 task), eval checker,
   false-positive fixes, CI workflow ready (never run on GitHub).
 
-## 0.1.0 — Dec 27, 2026 (local)
+## 0.1.0 — Dec 27, 2026 (local milestone, included in the initial release)
 - Six skills with deterministic helpers, validator, 9 tests.
