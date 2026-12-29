@@ -1,6 +1,12 @@
 # Changelog
 
 ## Unreleased
+- CI landed Dec 29, 2026: workflow added, first run failed only
+  Python 3.9 on ubuntu-latest, pinned ubuntu-22.04, run #2 green
+  (3.9/3.11/3.13). README and docs/testers.md updated the same day —
+  both still said "no GitHub CI yet", which stopped being true.
+  Discussion #1 still has no replies and there are no issues;
+  still no known users, still no live-session evidence.
 - Tester-ready docs Dec 28, 2026: docs/testers.md (one lead skill, a
   15-minute test with a should-fire and a should-stay-quiet task, and a
   copy-paste report format), a tester-report issue template, and a

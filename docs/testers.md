@@ -1,7 +1,9 @@
 # First testers: a 15-minute test
 
-This repo was published on Dec 27, 2026. As of Dec 28 it has no users
-outside me, no GitHub CI run yet, and it has never been loaded inside a
+This repo was published on Dec 27, 2026. As of Dec 29 it has no known users
+outside me and no tester reports yet (Discussion #1 has no replies;
+CI went green Dec 29 on Python 3.9/3.11/3.13, which only proves the
+helpers pass their own tests), and it has never been loaded inside a
 live Claude Code or Codex session by anyone I know of. The routing
 numbers in the README come from a blind simulation by one model, not
 from a real product. I am saying that first because the whole point of

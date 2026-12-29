@@ -33,7 +33,7 @@ shouldn't have" helps me more than a star does.
 | Claim | Status |
 |---|---|
 | 6 skills, validator 0 errors | Proven locally Dec 27, 2026 |
-| 78 tests pass | Proven locally Dec 27, 2026; GitHub CI not yet enabled |
+| 78 tests pass | Proven locally Dec 27, 2026; GitHub CI green Dec 29, 2026 (Python 3.9/3.11/3.13, run #2) |
 | Trigger routing 93-95/96 | Blind simulation by one model, not live product accuracy |
 | With/without skill trials | Simulation, small N — see docs/trials-with-without.md |
 | Best in world / production-proven / users | NOT claimed. No users yet. |
@@ -96,7 +96,7 @@ Claude Code or Codex session. Product trigger accuracy is still unmeasured.
 - Not tested inside a live agent session. The installer is tested copying into temp directories for Claude/Codex/generic paths; loading inside the real products is not yet verified (docs/install.md).
 - Eval sets have been run only as a blind simulation by an independent agent (docs/eval-simulation.md), never inside a live Claude Code or Codex session. Do not quote the simulation numbers as product accuracy.
 - Adversarial trials Dec 27 found and fixed real bypasses (whitespace, bidi/tag unicode, split-line secrets, FATAL log misses); tests/test_trials_dec27.py pins them. Known misses stay: leet/homoglyph MCP text, fake evidence URLs (presence check only).
-- No GitHub CI yet. A workflow file is prepared (Python 3.9/3.11/3.13, validator + eval check + tests) but has not been added to this repo, so nothing runs on push. Locally, all three pass. That gap is mine to close, not a green badge I get to borrow.
+- GitHub CI went green Dec 29, 2026, run #2 (validator + eval check + 78 tests on Python 3.9/3.11/3.13). The first run failed only Python 3.9 on ubuntu-latest; pinning ubuntu-22.04 fixed it. That proves the helpers pass their own tests. It does not prove a skill helps inside a live session — still unmeasured, still the tester ask above.
 
 ## Format notes
 
