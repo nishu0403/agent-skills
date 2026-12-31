@@ -1,8 +1,8 @@
-# Publish pack (prepared Dec 27, 2026 — not published)
+# Publish pack (prepared Dec 27, 2026 — published since)
 
-Everything needed to go public in one sitting. Nothing here has been
-pushed; publishing needs Nishant's signed-in Chrome (the GitHub App only
-has select repositories and cannot create this one).
+Historical record of the publish steps. The repo is public at
+github.com/nishu0403/agent-skills and CI went green Dec 29, 2026
+(Python 3.9/3.11/3.13). Still experimental, still zero users.
 
 ## Repo settings
 
@@ -64,7 +64,8 @@ talks is a prompt with a folder around it.
   only, no file access) scored in docs/eval-simulation.md. That is a
   simulation, not a live product agent; trigger accuracy in Claude Code
   or Codex is still unmeasured and I will not quote it as otherwise.
-- 66 tests including adversarial trials. Known misses are listed in the
+- 78 tests including adversarial trials (66 at first publish; count
+  updated Dec 31, 2026 to match the current suite). Known misses are listed in the
   README, not hidden: leet/homoglyph MCP text, fake evidence URLs,
   paraphrased injection.
 
